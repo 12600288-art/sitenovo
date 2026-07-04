@@ -1,0 +1,291 @@
+*{
+    box-sizing: border-box;
+    margin: 0%;
+}
+body{ 
+    font-family: "Archivo Black", sans-serif;
+    font-weight: 400;
+    font-style: normal;;
+background-color: #1C1C1C}
+
+header>ul>li{ display: inline-block;
+width: 7%;
+text-transform: uppercase;
+}
+
+.font a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.font a:hover {
+    color: #bfbfbf;
+}
+
+header>ul {padding: 0;
+margin-top: 30px;}
+
+header { text-align: center;}
+
+
+li {color: rgb(255, 255, 255);}
+
+#li1 img {
+width: 300px;
+margin-left: -1700px;
+height: 380px;
+margin-top: -165px;
+}
+
+#cadastro {
+    color: black;
+    background-color: #A0AECD;
+}
+
+#rodape1 {
+    letter-spacing: -1px;
+    line-height: 1.0em;
+    color: #00C3D0;
+    display: flex;
+    margin-left: 650px;
+    margin-top: -100px;
+    font-family: "Bowlby One", sans-serif;
+    text-transform: uppercase;
+    font-size: 100px;
+}
+
+.formulario{
+    width:90%;
+    margin:auto;
+    border:1px solid #9b9b9b;
+    padding:25px;
+    margin-top: 20px;
+}
+
+.campo{
+    display:flex;
+    align-items:center;
+    margin:38px 0;
+}
+
+.campo label{
+    width:120px;
+    color:white;
+    font-size:22px;
+    font-weight:bold;
+}
+
+.campo input{
+    flex:1;
+    height:32px;
+    background:#55555525;
+    border:1px solid #3a3a3a;
+    border-radius:5px;
+    color:white;
+    padding:0 10px;
+}
+
+.campo button{
+    margin-left:-60px;
+    width:60px;
+    height:22px;
+    background:transparent;
+    border:none;
+    color:white;
+    font-size:10px;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+#rodape3 {
+     letter-spacing: -1px;
+    line-height: 1.0em;
+    color: #ffffff;
+    display: flex;
+    margin-left: 560px;
+    margin-top: 130px;
+    font-family: "Bowlby One", sans-serif;
+    text-transform: uppercase;
+    font-size: 100px;
+}
+
+#pessoas img {
+    width: 1700px;
+    height: 1000px;
+    margin-top: 40px;
+    margin-left: 40px;
+}
+
+#rodape4 {
+    margin-top: 70px;
+    border-radius: 15px;
+    display: flex;
+    margin-left: 120px;
+    background-color: #4D4D4D;
+    height: 360px;
+    width: 1700px;
+    font-family: "Bowlby One", sans-serif;
+    text-transform: uppercase;
+    font-size: 60px;
+    line-height: 1.0em;
+}
+
+#s4 {
+    color: #1E1E1E;
+    font-family: "Bowlby One", sans-serif;
+    display: flex;
+    margin-left: 100px;
+    margin-top: 100px;
+}
+
+#logo1 img {
+display: flex;
+width: 380px;
+margin-left: 590px;
+height: 430px;
+margin-top: -400px;
+}
+
+#s5 {
+font-family: "Boogaloo", sans-serif; 
+font-size: 23px;
+color: #1E1E1E;
+display: flex;
+width: 340px;
+margin-left: 1000px;
+height: 400px;
+margin-top: -270px;
+font-weight: 800;
+}
+
+#msg {
+       color: #1E1E1E;
+    font-family: "Bowlby One", sans-serif;
+    display: flex;
+    margin-left: 80px;
+     margin-top: 150px;
+     font-size: 23px;
+}
+
+#msg1 {
+    font-size: 21px;
+    color: #1E1E1E;
+    font-family: "Bowlby One", sans-serif;
+    display: flex;
+    margin-left: 1250px;
+     margin-top: -550px;
+}
+
+.container {
+    width: 350px;
+    height: 50px;
+    border: 2px solid #1E1E1E;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 15px;
+    background: #4D4D4D;
+    margin-left: 20px;
+}
+
+.container input {
+    border: none;
+    outline: none;
+    flex: 1;
+    font-size: 16px;
+    background: transparent;
+}
+
+.container button {
+    border: none;
+    background: transparent;
+    font-weight: bold;
+    color: #1E1E1E;
+    cursor: pointer;
+    font-size: 16px;
+    display: flex;
+    margin-top: 55px;
+    margin-left: 250px
+}
+
+#enviar{
+     display: flex;
+    margin-left: 1350px;
+     margin-top: -500px;
+}
+
+#pedidos2
+{
+    position: relative;
+    width: 230px;
+    height: 75px;
+}
+
+.fundo1{
+    font-family: "Bowlby One", sans-serif;
+    position: absolute;
+    width: 230px;
+    height: 75px;
+    background: #000;
+    top: 10px;
+    left: 10px;
+}
+
+button{
+    position: absolute;
+    width: 230px;
+    height: 75px;
+    background: #e8e2db;
+    border: 5px solid #222;
+    font-size: 32px;
+    font-weight: bold;
+    cursor: pointer;
+    z-index: 1;
+}
+
+#pedidos2{
+     font-family: "Bowlby One", sans-serif;
+    display: flex;
+    margin-left: 1170px;
+    margin-top: 50px;
+    background-color: #ffffff;
+   height: 40px;
+    width: 130px;
+
+
+}
+
+.botao2{
+      font-family: "Bowlby One", sans-serif;
+    position: relative;
+    width: 230px;
+    height: 75px;
+    margin-left: 900px;
+    margin-top: -100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.fundo2{
+    position: absolute;
+    width: 230px;
+    height: 75px;
+    background: #000;
+    top: 10px;
+    left: 10px;
+}
+
+button{
+    position: absolute;
+    width: 230px;
+    height: 75px;
+    background: #e8e2db;
+    border: 5px solid #222;
+    font-size: 32px;
+    font-weight: bold;
+    cursor: pointer;
+    z-index: 1;
+}
